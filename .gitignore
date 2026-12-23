@@ -1,0 +1,12 @@
+.obsidian/
+.trash/
+.vscode/
+.env
+.env.*
+*.pem
+*.key
+private/
+.venv/
+__pycache__/
+Thumbs.db
+.DS_Store
