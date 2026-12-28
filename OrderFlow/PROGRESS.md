@@ -1,5 +1,5 @@
 # Manual progress · optional offline fallback
-Use the checklist or START.html. They do not sync. Record minutes, result, evidence path, blocker and next step.
+Use the checklist or index.html. They do not sync. Record minutes, result, evidence path, blocker and next step.
 
 - [ ] W01D1 · 2027-01-04 · Event ≠ order | minutes / evidence / blocker / next
 - [ ] W01D2 · 2027-01-05 · Retry | minutes / evidence / blocker / next

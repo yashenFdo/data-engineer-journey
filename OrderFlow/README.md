@@ -1,9 +1,15 @@
 # OrderFlow · Data Engineering / 2027
 
-**මුලින් ZIP එක Extract All කරන්න. START.html double-click කරන්න.** Browser එකේ දවසේ card එකෙන් පටන් ගන්න. GitHub එකේම කියවනවා නම් [Week 01](weeks/01.md) බලන්න. [Backup & chat handoff](BACKUP.md) · [Data dictionary](DATA.md) · [References](SOURCES.md)
+**මුලින් ZIP එක Extract All කරන්න. index.html double-click කරන්න.** Browser එකේ දවසේ card එකෙන් පටන් ගන්න. GitHub එකේම කියවනවා නම් [Week 01](weeks/01.md) බලන්න. [Backup & chat handoff](BACKUP.md) · [Data dictionary](DATA.md) · [References](SOURCES.md)
 
 **One capstone · Four demos · 120 sessions · 280 scheduled hours**  
-4 January – 29 May 2027 · ඉරිදා නිවාඩු. Mar 29–Apr 4 සහ Apr 26–May 2 catch-up breaks. Dates are suggestions. If you miss a day, resume the first unfinished card.
+4 January – 29 May 2027 · ඉරිදා නිවාඩු. Mar 29–Apr 4 is the catch-up break. Dates are suggestions. If you miss a day, resume the first unfinished card.
+
+## Study dashboard
+
+Open [index.html](index.html) locally. Moving from START.html? Export your existing progress first, then use Backup → Import progress. Activity tracks dated completions, with Sundays optional. Quick mode records partial work. Use the full session to mark it complete. Curriculum includes search, reading and all 20 labs. Projects contains the acceptance criteria.
+
+If serving the repository root, open the OrderFlow/ subdirectory. Keep logs, personal notes, textbooks and credentials out of published folders. The private dashboard displays your first name and initials. The standalone Pages export uses a neutral greeting. Run Python locally.
 
 ## First 15 minutes
 
