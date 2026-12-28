@@ -1,0 +1,123 @@
+# Manual progress · optional offline fallback
+Use the checklist or START.html. They do not sync. Record minutes, result, evidence path, blocker and next step.
+
+- [ ] W01D1 · 2027-01-04 · Event ≠ order | minutes / evidence / blocker / next
+- [ ] W01D2 · 2027-01-05 · Retry | minutes / evidence / blocker / next
+- [ ] W01D3 · 2027-01-06 · Current state | minutes / evidence / blocker / next
+- [ ] W01D4 · 2027-01-07 · Break & repair | minutes / evidence / blocker / next
+- [ ] W01D5 · 2027-01-08 · Interview | minutes / evidence / blocker / next
+- [ ] W01D6 · 2027-01-09 · Demo | minutes / evidence / blocker / next
+- [ ] W02D1 · 2027-01-11 · Missing values | minutes / evidence / blocker / next
+- [ ] W02D2 · 2027-01-12 · Parsing | minutes / evidence / blocker / next
+- [ ] W02D3 · 2027-01-13 · Quarantine | minutes / evidence / blocker / next
+- [ ] W02D4 · 2027-01-14 · Break & repair | minutes / evidence / blocker / next
+- [ ] W02D5 · 2027-01-15 · Interview | minutes / evidence / blocker / next
+- [ ] W02D6 · 2027-01-16 · Demo | minutes / evidence / blocker / next
+- [ ] W03D1 · 2027-01-18 · Grain | minutes / evidence / blocker / next
+- [ ] W03D2 · 2027-01-19 · Join cardinality | minutes / evidence / blocker / next
+- [ ] W03D3 · 2027-01-20 · Aggregation | minutes / evidence / blocker / next
+- [ ] W03D4 · 2027-01-21 · Break & repair | minutes / evidence / blocker / next
+- [ ] W03D5 · 2027-01-22 · Interview | minutes / evidence / blocker / next
+- [ ] W03D6 · 2027-01-23 · Demo | minutes / evidence / blocker / next
+- [ ] W04D1 · 2027-01-25 · Lag | minutes / evidence / blocker / next
+- [ ] W04D2 · 2027-01-26 · Median | minutes / evidence / blocker / next
+- [ ] W04D3 · 2027-01-27 · Percentile | minutes / evidence / blocker / next
+- [ ] W04D4 · 2027-01-28 · Break & repair | minutes / evidence / blocker / next
+- [ ] W04D5 · 2027-01-29 · Interview | minutes / evidence / blocker / next
+- [ ] W04D6 · 2027-01-30 · Demo | minutes / evidence / blocker / next
+- [ ] W05D1 · 2027-02-01 · Query plan | minutes / evidence / blocker / next
+- [ ] W05D2 · 2027-02-02 · Index | minutes / evidence / blocker / next
+- [ ] W05D3 · 2027-02-03 · Timing | minutes / evidence / blocker / next
+- [ ] W05D4 · 2027-02-04 · Break & repair | minutes / evidence / blocker / next
+- [ ] W05D5 · 2027-02-05 · Interview | minutes / evidence / blocker / next
+- [ ] W05D6 · 2027-02-06 · Demo | minutes / evidence / blocker / next
+- [ ] W06D1 · 2027-02-08 · Fact table | minutes / evidence / blocker / next
+- [ ] W06D2 · 2027-02-09 · Dimension | minutes / evidence / blocker / next
+- [ ] W06D3 · 2027-02-10 · SCD Type 2 | minutes / evidence / blocker / next
+- [ ] W06D4 · 2027-02-11 · Break & repair | minutes / evidence / blocker / next
+- [ ] W06D5 · 2027-02-12 · Interview | minutes / evidence / blocker / next
+- [ ] W06D6 · 2027-02-13 · Demo | minutes / evidence / blocker / next
+- [ ] W07D1 · 2027-02-15 · Raw storage | minutes / evidence / blocker / next
+- [ ] W07D2 · 2027-02-16 · Curated storage | minutes / evidence / blocker / next
+- [ ] W07D3 · 2027-02-17 · Snapshot | minutes / evidence / blocker / next
+- [ ] W07D4 · 2027-02-18 · Break & repair | minutes / evidence / blocker / next
+- [ ] W07D5 · 2027-02-19 · Interview | minutes / evidence / blocker / next
+- [ ] W07D6 · 2027-02-20 · Demo | minutes / evidence / blocker / next
+- [ ] W08D1 · 2027-02-22 · Transaction | minutes / evidence / blocker / next
+- [ ] W08D2 · 2027-02-23 · Conditional update | minutes / evidence / blocker / next
+- [ ] W08D3 · 2027-02-24 · Concurrency | minutes / evidence / blocker / next
+- [ ] W08D4 · 2027-02-25 · Break & repair | minutes / evidence / blocker / next
+- [ ] W08D5 · 2027-02-26 · Interview | minutes / evidence / blocker / next
+- [ ] W08D6 · 2027-02-27 · Demo | minutes / evidence / blocker / next
+- [ ] W09D1 · 2027-03-01 · Batch | minutes / evidence / blocker / next
+- [ ] W09D2 · 2027-03-02 · Partition | minutes / evidence / blocker / next
+- [ ] W09D3 · 2027-03-03 · Backfill | minutes / evidence / blocker / next
+- [ ] W09D4 · 2027-03-04 · Break & repair | minutes / evidence / blocker / next
+- [ ] W09D5 · 2027-03-05 · Interview | minutes / evidence / blocker / next
+- [ ] W09D6 · 2027-03-06 · Demo | minutes / evidence / blocker / next
+- [ ] W10D1 · 2027-03-08 · Contract | minutes / evidence / blocker / next
+- [ ] W10D2 · 2027-03-09 · Staging | minutes / evidence / blocker / next
+- [ ] W10D3 · 2027-03-10 · Mart | minutes / evidence / blocker / next
+- [ ] W10D4 · 2027-03-11 · Break & repair | minutes / evidence / blocker / next
+- [ ] W10D5 · 2027-03-12 · Interview | minutes / evidence / blocker / next
+- [ ] W10D6 · 2027-03-13 · Demo | minutes / evidence / blocker / next
+- [ ] W11D1 · 2027-03-15 · Dependency | minutes / evidence / blocker / next
+- [ ] W11D2 · 2027-03-16 · Failure signal | minutes / evidence / blocker / next
+- [ ] W11D3 · 2027-03-17 · Retry | minutes / evidence / blocker / next
+- [ ] W11D4 · 2027-03-18 · Break & repair | minutes / evidence / blocker / next
+- [ ] W11D5 · 2027-03-19 · Interview | minutes / evidence / blocker / next
+- [ ] W11D6 · 2027-03-20 · Demo | minutes / evidence / blocker / next
+- [ ] W12D1 · 2027-03-22 · Change event | minutes / evidence / blocker / next
+- [ ] W12D2 · 2027-03-23 · Event time | minutes / evidence / blocker / next
+- [ ] W12D3 · 2027-03-24 · Merge | minutes / evidence / blocker / next
+- [ ] W12D4 · 2027-03-25 · Break & repair | minutes / evidence / blocker / next
+- [ ] W12D5 · 2027-03-26 · Interview | minutes / evidence / blocker / next
+- [ ] W12D6 · 2027-03-27 · Demo | minutes / evidence / blocker / next
+- [ ] W13D1 · 2027-04-05 · Stream | minutes / evidence / blocker / next
+- [ ] W13D2 · 2027-04-06 · Routing | minutes / evidence / blocker / next
+- [ ] W13D3 · 2027-04-07 · Checkpoint | minutes / evidence / blocker / next
+- [ ] W13D4 · 2027-04-08 · Break & repair | minutes / evidence / blocker / next
+- [ ] W13D5 · 2027-04-09 · Interview | minutes / evidence / blocker / next
+- [ ] W13D6 · 2027-04-10 · Demo | minutes / evidence / blocker / next
+- [ ] W14D1 · 2027-04-12 · Replica lag | minutes / evidence / blocker / next
+- [ ] W14D2 · 2027-04-13 · Timeout | minutes / evidence / blocker / next
+- [ ] W14D3 · 2027-04-14 · Majority | minutes / evidence / blocker / next
+- [ ] W14D4 · 2027-04-15 · Break & repair | minutes / evidence / blocker / next
+- [ ] W14D5 · 2027-04-16 · Interview | minutes / evidence / blocker / next
+- [ ] W14D6 · 2027-04-17 · Demo | minutes / evidence / blocker / next
+- [ ] W15D1 · 2027-04-19 · Skew | minutes / evidence / blocker / next
+- [ ] W15D2 · 2027-04-20 · Load ratio | minutes / evidence / blocker / next
+- [ ] W15D3 · 2027-04-21 · Shuffle | minutes / evidence / blocker / next
+- [ ] W15D4 · 2027-04-22 · Break & repair | minutes / evidence / blocker / next
+- [ ] W15D5 · 2027-04-23 · Interview | minutes / evidence / blocker / next
+- [ ] W15D6 · 2027-04-24 · Demo | minutes / evidence / blocker / next
+- [ ] W16D1 · 2027-04-26 · Least privilege | minutes / evidence / blocker / next
+- [ ] W16D2 · 2027-04-27 · Redaction | minutes / evidence / blocker / next
+- [ ] W16D3 · 2027-04-28 · Access boundary | minutes / evidence / blocker / next
+- [ ] W16D4 · 2027-04-29 · Break & repair | minutes / evidence / blocker / next
+- [ ] W16D5 · 2027-04-30 · Interview | minutes / evidence / blocker / next
+- [ ] W16D6 · 2027-05-01 · Demo | minutes / evidence / blocker / next
+- [ ] W17D1 · 2027-05-03 · Delivery lag | minutes / evidence / blocker / next
+- [ ] W17D2 · 2027-05-04 · Denominator | minutes / evidence / blocker / next
+- [ ] W17D3 · 2027-05-05 · Dashboard | minutes / evidence / blocker / next
+- [ ] W17D4 · 2027-05-06 · Break & repair | minutes / evidence / blocker / next
+- [ ] W17D5 · 2027-05-07 · Interview | minutes / evidence / blocker / next
+- [ ] W17D6 · 2027-05-08 · Demo | minutes / evidence / blocker / next
+- [ ] W18D1 · 2027-05-10 · Baseline | minutes / evidence / blocker / next
+- [ ] W18D2 · 2027-05-11 · Time split | minutes / evidence / blocker / next
+- [ ] W18D3 · 2027-05-12 · MAE | minutes / evidence / blocker / next
+- [ ] W18D4 · 2027-05-13 · Break & repair | minutes / evidence / blocker / next
+- [ ] W18D5 · 2027-05-14 · Interview | minutes / evidence / blocker / next
+- [ ] W18D6 · 2027-05-15 · Demo | minutes / evidence / blocker / next
+- [ ] W19D1 · 2027-05-17 · Regression | minutes / evidence / blocker / next
+- [ ] W19D2 · 2027-05-18 · Counterexample | minutes / evidence / blocker / next
+- [ ] W19D3 · 2027-05-19 · Automation | minutes / evidence / blocker / next
+- [ ] W19D4 · 2027-05-20 · Break & repair | minutes / evidence / blocker / next
+- [ ] W19D5 · 2027-05-21 · Interview | minutes / evidence / blocker / next
+- [ ] W19D6 · 2027-05-22 · Demo | minutes / evidence / blocker / next
+- [ ] W20D1 · 2027-05-24 · Reproducibility | minutes / evidence / blocker / next
+- [ ] W20D2 · 2027-05-25 · Trade-off | minutes / evidence / blocker / next
+- [ ] W20D3 · 2027-05-26 · Evidence | minutes / evidence / blocker / next
+- [ ] W20D4 · 2027-05-27 · Break & repair | minutes / evidence / blocker / next
+- [ ] W20D5 · 2027-05-28 · Interview | minutes / evidence / blocker / next
+- [ ] W20D6 · 2027-05-29 · Demo | minutes / evidence / blocker / next

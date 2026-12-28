@@ -1,0 +1,1 @@
+EXPLAIN QUERY PLAN SELECT * FROM raw WHERE customer_id=50;
