@@ -1,5 +1,7 @@
 # Data Engineering · මගේ සටහන්
 
+[මෙතැනින් පටන් ගන්න · සති 16ක සැලැස්ම සහ පළවෙනි lab එක](ROADMAP.md)
+
 [01 · Data Engineering කියන්නේ මොකක්ද?](01-fundamentals/01-data-engineering.md)
 
 පළවෙනි පාඩමට coding අවශ්‍ය නැහැ. කඩේක බිල් තුනකින් පටන් ගමු.
