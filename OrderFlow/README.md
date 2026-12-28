@@ -1,9 +1,11 @@
 # OrderFlow · Data Engineering / 2027
 
-**මුලින් ZIP එක Extract All කරන්න. index.html double-click කරන්න.** Browser එකේ දවසේ card එකෙන් පටන් ගන්න. GitHub එකේම කියවනවා නම් [Week 01](weeks/01.md) බලන්න. [Backup & chat handoff](BACKUP.md) · [Data dictionary](DATA.md) · [References](SOURCES.md)
+**Extract the ZIP file and double-click `index.html`.** Start with the session shown on the dashboard. On GitHub, open [Week 1](weeks/01.md).
+
+[Backup & chat handoff](BACKUP.md) · [Data dictionary](DATA.md) · [References](SOURCES.md)
 
 **One capstone · Four demos · 120 sessions · 280 scheduled hours**  
-4 January – 29 May 2027 · ඉරිදා නිවාඩු. Mar 29–Apr 4 is the catch-up break. Dates are suggestions. If you miss a day, resume the first unfinished card.
+4 January – 29 May 2027 · Sundays are free. Mar 29–Apr 4 is the catch-up break. Dates are suggestions. If you miss a day, resume the first unfinished card.
 
 ## Study dashboard
 
@@ -18,7 +20,7 @@ If serving the repository root, open the OrderFlow/ subdirectory. Keep logs, per
        py lab.py 1
        py lab.py test
 
-2. පේළි 11,200ම orders කියලා ගත්තොත් ඇයි වැරදි? Order 130 බලන්න. In sql/01.sql try SELECT * FROM raw WHERE order_id=130 ORDER BY arrival. Run py lab.py 1 again. Keep your experiment in evidence/ and restore the original query.
+2. Why would counting all 11,200 rows as orders give the wrong result? Look at order 130. In sql/01.sql try SELECT * FROM raw WHERE order_id=130 ORDER BY arrival. Run py lab.py 1 again. Keep your experiment in evidence/ and restore the original query.
 3. SQL files each contain one query. Every run generates a fresh SQLite database and prints up to 30 rows. events.csv is a sample export. Editing it only affects exercises that read CSV directly. py lab.py export overwrites that export.
 4. Save your evidence. Export progress.json and keep it with your code. The weekly SQL and outputs are worked starters. Your assignment is to build the extended components yourself.
 

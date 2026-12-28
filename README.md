@@ -1,15 +1,22 @@
-# Data Engineering · මගේ සටහන්
+# My Data Engineering Journey
 
-[මෙතැනින් පටන් ගන්න · සති 16ක සැලැස්ම සහ පළවෙනි lab එක](ROADMAP.md)
+Start with [OrderFlow](OrderFlow/README.md), the current 20-week course. It includes 120 study sessions, four projects and a final capstone.
 
-[01 · Data Engineering කියන්නේ මොකක්ද?](01-fundamentals/01-data-engineering.md)
+## Open the dashboard
 
-පළවෙනි පාඩමට coding අවශ්‍ය නැහැ. කඩේක බිල් තුනකින් පටන් ගමු.
+1. Download the repository as a ZIP and extract it, or clone it with Git.
+2. Open the `OrderFlow` folder and double-click `index.html`.
+3. Select **Start learning**. When you finish, use **Backup** to export your progress.
 
-[02 · Day 01 — Sales pipeline, Grain, WHERE සහ HAVING](01-fundamentals/02-day-01.md)
+You can also [read Week 1 on GitHub](OrderFlow/weeks/01.md).
 
-## සටහන් භාවිත කරන විදිහ
+## Lesson notes
 
-1. පාඩම කියවලා උදාහරණය තමන්ගේ වචනවලින් පැහැදිලි කරන්න.
-2. අවසානයේ තියෙන ප්‍රශ්නයට අදහස ලියන්න.
-3. තේරෙන්නේ නැති තැනක් තිබුණොත් ඒක සලකුණු කරලා ආපහු කතා කරමු.
+- [01 · What is data engineering?](01-fundamentals/01-data-engineering.md) — Start with three receipts from a shop. No coding is needed.
+- [02 · Sales pipeline, grain, WHERE and HAVING](01-fundamentals/02-day-01.md)
+
+Read each lesson and explain the example in your own words. Write your answer to the last question. Mark anything you want to review.
+
+## Earlier study plan
+
+[FlyOnMap · 16-week plan and first lab](ROADMAP.md)

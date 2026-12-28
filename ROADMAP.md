@@ -1,29 +1,33 @@
 # Data Engineering · FlyOnMap study plan
 
-**28 Dec 2026 – 21 Apr 2027** · Monday–Saturday · දවසකට පැය 3 · Sunday විවේකය
+This is the earlier 16-week plan. For the current course, see [OrderFlow](OrderFlow/README.md).
 
-**අවසාන ඉලක්කය** — Sample booking events වලින් දවසේ confirmations සහ cancellations ගණන් කරලා උදේ 8ට ලැබෙන report එකක් හදන්න. එකම file එක දෙපාරක් ආවත් ගණන් වෙනස් නොවිය යුතුයි. File එකක් අඩු නම් report එක incomplete කියලා පෙන්වන්න. වෙන කෙනෙකුට README එකෙන් project එක run කරන්න පුළුවන් වෙන්න ඕනේ.
+**28 December 2026 – 21 April 2027** · 3 hours a day, Monday to Saturday. Sundays are free.
 
-[මුල් සටහන](01-fundamentals/01-data-engineering.md) · [Day 01 SQL](01-fundamentals/02-day-01.md) · [Darshil Parmarගේ වීඩියෝව](https://youtu.be/5ubG_ui8cfM)
+## Goal
 
-## දැන් පටන් ගන්න තැන
+Use sample booking events to build a daily report by 8 AM. Count confirmations and cancellations. Loading the same file twice must give the same totals. If a file is missing, mark the report as incomplete. Write a README so another person can run the project.
 
-අපි grain, duplicate records, GROUP BY, WHERE සහ HAVING ගැන කතා කළා. ඊළඟට ඒ දැනුම booking history එකකට යොදමු. SQL sessions වලදී නැවත තනියම ලියලා බලමු. ACID වල Consistency සහ Isolation සතිය 3ට තියාගමු.
+[First lesson](01-fundamentals/01-data-engineering.md) · [Day 1 SQL](01-fundamentals/02-day-01.md) · [Darshil Parmar’s video](https://youtu.be/5ubG_ui8cfM)
 
-### Week 01 · එක booking එකක් report එකට යන හැටි
+## Where to start
 
-| දවස | එක ඉලක්කයක් | ඉවරයි කියලා පෙන්වන වැඩේ |
+Apply what you learned about grain, duplicate records, GROUP BY, WHERE and HAVING to booking history. Write the queries again without help during SQL practice. In week 3, review consistency and isolation in ACID.
+
+### Week 1 · Follow a booking from the app to the report
+
+| Day | Goal | Task |
 |---|---|---|
-| Mon 28 Dec | Current state සහ event history වෙන් කරන්න | පහළ උදාහරණයට booking rows සහ event rows අඳින්න. |
-| Tue 29 Dec | Generation, storage, ingestion, transformation, serving හඳුනාගන්න | App එකේ ඉඳන් report එකට diagram එකක් අඳින්න. Storage භාවිත වන තැන් ලකුණු කරන්න. |
-| Wed 30 Dec | OLTP සහ OLAP වෙන් කරන්න | එක booking එකක් වෙනස් කරන query එකත් දවසේ summary query එකත් පැහැදිලි කරන්න. |
-| Thu 31 Dec | Row එකේ grain එක තීරණය කරන්න | එකම booking එකට events දෙකක් දාලා event ID එකක් අවශ්‍ය ඇයි කියන්න. |
-| Fri 1 Jan | Report එක හදන්න | Status එක අනුව COUNT ලියන්න. අතින් ගණනය කළ උත්තරයට සසඳන්න. |
-| Sat 2 Jan | අලුත් data එකකින් තනියම පරීක්ෂා කරන්න | අලුත් booking එකක් සහ duplicate event එකක් දාන්න. වැරදි count එකක් ආවොත් හේතුව හොයන්න. |
+| Mon 28 Dec | Compare current status and event history | Draw the booking and event tables for the example below. |
+| Tue 29 Dec | Identify how data is generated, stored, collected, transformed and served | Draw the steps from the app to the report. Mark where data is stored. |
+| Wed 30 Dec | Compare OLTP and OLAP | Explain one query that updates a booking and one that summarizes the day. |
+| Thu 31 Dec | Define what one row represents | Add two events for one booking. Explain why each event needs its own ID. |
+| Fri 1 Jan | Build the report | Count events by status in SQL. Check the totals by hand. |
+| Sat 2 Jan | Test with new data | Add a new booking and a duplicate event. Find the cause of any wrong count. |
 
-### පළමු lab එක · මේසයක්, කඩදාසියක් හෝ Obsidian ඇති
+### First lab · Use paper or Obsidian
 
-එකම දවසේ සිදුවීම්. එක් status change එකකට එක් event එකයි.
+All three events happened on the same day. Each row records one change in status.
 
 | Event | Booking | Time | Status |
 |---|---|---|---|
@@ -31,63 +35,63 @@
 | E2 | 102 | 10:00 | CONFIRMED |
 | E3 | 101 | 14:00 | CANCELLED |
 
-1. රෑ 12ට එක් booking එකකට අන්තිම status එක විතරක් පෙන්වන table එක ලියන්න.
-2. අද CONFIRMED වුණු bookings කීයද? දවස අවසානයේ CONFIRMED තත්ත්වයේ තියෙන්නේ කීයද?
-3. 101 cancel වෙන්න ගිය කාලය හොයන්න. අන්තිම status එක විතරක් තිබුණා නම් අවශ්‍ය තොරතුරු මොනවාද?
-4. අලුත් උදාහරණයක් හදලා මේ ප්‍රශ්න තුන තනියම විසඳන්න.
+1. Make a table showing the final status of each booking at the end of the day.
+2. How many bookings were confirmed today? How many were still confirmed at the end of the day?
+3. How long did it take to cancel booking 101? What information would you lose if you kept only the final status?
+4. Create another example and answer the same three questions on your own.
 
 <details>
-<summary>උත්සාහ කළාට පස්සේ පිළිතුරු බලන්න</summary>
+<summary>Check your answers after you try</summary>
 
-101 CANCELLED, 102 CONFIRMED. අද confirm වුණු bookings දෙකයි. අවසානයේ confirmed එකයි. 101ට පැය පහයි. ඒ කාලය සොයන්න confirmation සහ cancellation timestamps දෙකම ඕනේ.
+Booking 101 was cancelled. Booking 102 was confirmed. Two bookings were confirmed during the day, and one was still confirmed at the end. Booking 101 was cancelled five hours after confirmation. You need both timestamps to calculate that gap.
 
 </details>
 
-## සෑම පැය 3ක session එකක්ම
+## A three-hour session
 
-| මිනිත්තු | වැඩේ |
+| Minutes | Task |
 |---|---|
-| 0–15 | ඊයේ කළ වැඩේ notes නැතුව නැවත කරන්න. |
-| 15–45 | අද සංකල්පය එක උදාහරණයකින් ඉගෙනගන්න. |
-| 45–75 | එක උදාහරණයක් එක්කම විසඳමු. |
-| 75–85 | විවේකය |
-| 85–150 | වෙනස් input එකක් එක්ක lab එක තනියම කරන්න. |
-| 150–170 | Expected සහ actual results සසඳන්න. වැරැද්දක් හදා නැවත පරීක්ෂා කරන්න. |
-| 170–180 | GitHub එකට note හෝ code එක සහ ඊළඟට පටන්ගන්න තැන ලියන්න. |
+| 0–15 | Repeat yesterday’s task without notes. |
+| 15–45 | Learn one idea through an example. |
+| 45–75 | Work through an example with help. |
+| 75–85 | Take a break. |
+| 85–150 | Try the lab on your own with different input. |
+| 150–170 | Compare the expected and actual results. Fix a mistake and test again. |
+| 170–180 | Save your notes or code to GitHub. Write down where to start next time. |
 
-**සතිය අවසානයේ** — හදපු දේ run කරන්න හෝ පෙන්වන්න, තීරණයක් පැහැදිලි කරන්න, input එක වෙනස් කළාම result එක කලින් කියන්න. අමාරු කොටස ඊළඟ session එකේ මුලින්ම නැවත කරමු.
+At the end of each week, show your work, explain one decision and predict what will happen when the input changes. Start the next session with the hardest part.
 
-## සති 16ක වැඩ පිළිවෙළ
+## Weekly plan
 
-සති 16 × දවස් 6 = sessions 96. අවසාන දවස් 3 එක්ක පැය 297ක් දක්වා. කලින් කරපු sessions මේ ගණනට ඇතුළත් නැහැ.
+Six sessions a week for 16 weeks gives you 96 sessions. With the last three days, the plan allows up to 297 hours. Earlier sessions are separate.
 
-| Week | Focus | සෙනසුරාදා පෙන්වන්න |
+| Week | Focus | Saturday demo |
 |---|---|---|
-| 01 | Lifecycle, source systems, OLTP/OLAP | Booking timeline සහ report sketch |
-| 02 | PostgreSQL, keys, joins, grouping | Country-wise report සහ test cases |
-| 03 | Transactions, ACID, window functions | Failed cancellation එක rollback කරලා latest status query එක ලියන්න |
-| 04 | Python, CSV, JSON, Parquet | Python script එකකින් records validate කරලා වැරදි rows වෙන් කරන්න |
-| 05 | Storage, warehouse, lake, lakehouse | එක dataset එකකට storage option එකක් තෝරා cost සහ query අවශ්‍යතා පැහැදිලි කරන්න |
-| 06 | Batch ingestion, incremental loads, CDC | එකම file එක දෙවරක් load කරලා counts සසඳන්න |
-| 07 | ETL/ELT, star schema, SCD Type 2 | Hotel category එක වෙනස් වුණත් පරණ booking එකට අදාළ category එක හොයන්න |
-| 08 | dbt, staging, data quality | Duplicate key සහ missing hotel tests fail කරලා හදන්න |
-| 09 | Airflow, retries, backfill | දවසක data නැතිවුණාම alert කරලා ඒ දවස විතරක් නැවත run කරන්න |
-| 10 | AWS S3 and Athena | AWS lab access තිබේ නම් cloud query එකක්, නැත්නම් local Parquet query එකක් සහ cloud design එකක් |
-| 11 | Streaming and Kafka | Batch report එකට සහ live cancellation alert එකට වෙනස් අවශ්‍යතා පෙන්වන්න |
-| 12 | Spark basics | PySpark sample aggregation එක PostgreSQL result එකට සසඳන්න |
-| 13 | Serving, BI, ML basics | Daily report එක සහ prediction වෙලාවේ දැනගත හැකි features ලැයිස්තුවක් |
-| 14 | DataOps, contracts, governance | Column එකක් rename කරද්දී test එක fail වෙන හැටි සහ sensitive fields ඉවත් කළ report එක |
-| 15 | End-to-end project | New input → validated report එක command එකකින් run කරන්න |
-| 16 | Portfolio and interviews | Fresh setup එකකින් demo එක run කරලා design decisions දෙකක් English වලින් පැහැදිලි කරන්න |
+| 01 | Lifecycle, source systems, OLTP/OLAP | Draw a booking timeline and sketch the report. |
+| 02 | PostgreSQL, keys, joins, grouping | Show a report by country and its test cases. |
+| 03 | Transactions, ACID, window functions | Roll back a failed cancellation and query the latest status. |
+| 04 | Python, CSV, JSON, Parquet | Validate records in Python and separate invalid rows. |
+| 05 | Storage, warehouse, lake, lakehouse | Choose storage for one dataset. Explain the cost and the queries it must support. |
+| 06 | Batch ingestion, incremental loads, CDC | Load the same file twice and compare counts. |
+| 07 | ETL/ELT, star schema, SCD Type 2 | Find the hotel category at the time of a booking, even after the category changes. |
+| 08 | dbt, staging, data quality | Make tests fail for a duplicate key and a missing hotel. Fix both problems. |
+| 09 | Airflow, retries, backfill | Send an alert for a missing day and rerun only that day. |
+| 10 | AWS S3 and Athena | Run a cloud query if you have AWS lab access. Otherwise, query Parquet locally and sketch the cloud setup. |
+| 11 | Streaming and Kafka | Compare the needs of a batch report and a live cancellation alert. |
+| 12 | Spark basics | Compare a PySpark summary with the PostgreSQL result. |
+| 13 | Serving, BI, ML basics | Show the daily report and list the features available at prediction time. |
+| 14 | DataOps, contracts, governance | Rename a column to trigger a test failure. Remove sensitive fields from the report. |
+| 15 | End-to-end project | Run one command to turn new input into a validated report. |
+| 16 | Portfolio and interviews | Run the demo on a fresh setup and explain two design choices in English. |
 
-**19–21 April** — අතපසු වුණු lab එකක්, mock interview එකක්, final demo එකක්. කාලය අඩු වුණොත් Kafka සහ Spark ගැඹුර අඩු කරලා working pipeline එකට මුල් තැන දෙමු. AI/ML එකට මේ වටයේදී feature preparation සහ leakage ගැන මූලික හැඳින්වීමක් ලැබෙනවා.
+**19–21 April** · Finish a missed lab, do a mock interview and give the final demo. If time is short, focus on getting the pipeline working and spend less time on Kafka and Spark. The ML section introduces feature preparation and data leakage.
 
-## වීඩියෝව භාවිත කරන හැටි
+## Video guide
 
-මේ සති සැලැස්ම FlyOnMap සඳහා අපේ අනුවර්තනයක්. වීඩියෝවේ FoodCo කතාවේ අදාළ කොටස අවශ්‍ය සතියේදී බලන්න.
+This plan adapts the FoodCo example in the video for FlyOnMap. Watch the relevant section as you work through each week.
 
-- [01:15 · පොත් දෙක](https://www.youtube.com/watch?v=5ubG_ui8cfM&t=75s) — Fundamentals of Data Engineering ප්‍රධාන මඟපෙන්වීම. Designing Data-Intensive Applications database internals අවශ්‍ය වෙලාවට.
-- [02:17 · Lifecycle](https://www.youtube.com/watch?v=5ubG_ui8cfM&t=137s) සහ [03:44 · OLTP / OLAP](https://www.youtube.com/watch?v=5ubG_ui8cfM&t=224s)
+- [01:15 · Two books](https://www.youtube.com/watch?v=5ubG_ui8cfM&t=75s) — Use *Fundamentals of Data Engineering* as the main guide. Read *Designing Data-Intensive Applications* to learn how databases work.
+- [02:17 · Lifecycle](https://www.youtube.com/watch?v=5ubG_ui8cfM&t=137s) and [03:44 · OLTP / OLAP](https://www.youtube.com/watch?v=5ubG_ui8cfM&t=224s)
 - [05:10 · Formats and storage](https://www.youtube.com/watch?v=5ubG_ui8cfM&t=310s)
 - [10:09 · Ingestion](https://www.youtube.com/watch?v=5ubG_ui8cfM&t=609s)
 - [13:34 · Transformation and modeling](https://www.youtube.com/watch?v=5ubG_ui8cfM&t=814s)
